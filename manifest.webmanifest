@@ -4,7 +4,7 @@
   "short_name": "Ma 4ème année",
   "lang": "fr-CA",
   "dir": "ltr",
-  "description": "Jeu éducatif de 4e année du primaire (Québec) : français, mathématiques, histoire, sciences et anglais. Aucune publicité, aucun achat, aucune collecte de données.",
+  "description": "Jeu éducatif de 4e année du primaire (programmes du Québec et de France, CM1) : français, mathématiques, histoire, sciences et anglais. Aucune publicité, aucun achat, aucune collecte de données.",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
@@ -17,6 +17,12 @@
     "games"
   ],
   "icons": [
+    {
+      "src": "icones/icone-1024.png",
+      "sizes": "1024x1024",
+      "type": "image/png",
+      "purpose": "any"
+    },
     {
       "src": "icones/icone-192.png",
       "sizes": "192x192",
